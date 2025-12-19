@@ -1,0 +1,33 @@
+// {
+//   "name": "@autospace/sample-lib",
+//   "version": "1.0.0",
+//   "description": "",
+//   "main": "./dist/index.js",
+//   "types": "./dist/index.d.ts",
+//   "exports": {
+//     ".": {
+//       "import": "./dist/index.js",
+//       "require": "./dist/index.js", 
+//       "types": "./dist/index.d.ts"
+//     }
+//   },
+//   "scripts": {
+//     "build": "tsc"
+//   },
+//   "keywords": [],
+//   "author": "",
+//   "license": "ISC"
+// }
+
+ // "packages/*"
+
+// {
+//   "extends": "../../tsconfig.json",
+//   "compilerOptions": {
+//     "declaration": true,
+//     "declarationMap": true,
+//     "outDir": "dist",
+//     "module": "CommonJS",
+//     "rootDir": "."
+//   },
+// }

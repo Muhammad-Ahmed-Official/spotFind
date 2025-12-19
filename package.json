@@ -1,0 +1,29 @@
+{
+  "name": "parkingsystem",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "format": "prettier \"{apps,libs}/**/*.{ts,tsx,js,json}\" --ignore-path .gitignore",
+    "format:write": "prettier --write .",
+    "format:check": "prettier --check .",
+    "tsc": "concurrently -n web,api,lib -c blue,magenta,green \"npm run tsc --silent --prefix apps/web && echo Done\" \"npm run tsc --silent --prefix apps/api && echo Done\" \"npm run tsc --silent --prefix libs/sample-lib && echo Done\"",
+    "lint": "concurrently -n web,api -c blue,magenta,green \"npm run lint --silent --prefix apps/web && echo Done\" \"npm run lint --silent --prefix apps/api && echo Done\" ",
+    "prepare": "husky",
+    "validate": "npm run tsc && npm run lint && npm run format:check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "husky": "^9.1.7",
+    "prettier": "^3.7.4",
+    "typescript": "^5.9.3"
+  }
+}
